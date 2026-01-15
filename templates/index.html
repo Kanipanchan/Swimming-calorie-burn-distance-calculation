@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Swim Log</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🏊 Swim Log</h1>
+
+  <form action="/calc" method="post">
+    <label>体重 (kg)</label>
+    <input type="number" name="weight" step="0.1" required>
+
+    <label>基礎代謝 (BMR)</label>
+    <input type="number" name="bmr" required>
+
+    <label>練習メニュー</label>
+    <textarea name="menu" rows="8"
+      placeholder="200 swim
+50×8 fly
+100×4 fr easy"></textarea>
+
+    <button type="submit">計算する</button>
+  </form>
+</div>
+
+</body>
+</html>
